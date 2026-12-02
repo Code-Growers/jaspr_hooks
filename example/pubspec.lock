@@ -501,10 +501,10 @@ packages:
     dependency: "direct main"
     description:
       name: jaspr_content
-      sha256: "7c43a20f628f5fa11ea9a01ec6b771aff58b36218bfa211057fcc2d6d9918558"
+      sha256: "10faeb37debd5a85a1b3a862ee4b34c29e4e3ff181a569959b5b2cc055040d2e"
       url: "https://pub.dev"
     source: hosted
-    version: "0.6.0-beta.0"
+    version: "0.6.0-beta.1"
   jaspr_hooks:
     dependency: "direct main"
     description:
